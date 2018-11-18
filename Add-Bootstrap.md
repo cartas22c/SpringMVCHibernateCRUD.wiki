@@ -1,0 +1,1 @@
+http://www.springboottutorial.com/spring-boot-with-jquery-and-bootstrap-web-jars
