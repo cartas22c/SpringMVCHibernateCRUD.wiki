@@ -18,12 +18,6 @@
     <version>1.9.1</version>
 </dependency>
 
-***
-
-## Insertamos los enlaces en las paginas correspondientes: las diferentes vistas
-
-
-
 
 ***
 
