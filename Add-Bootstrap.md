@@ -2,23 +2,23 @@
 
 ## Añadimos al pom las dependencias para bootstrap y jquery
 
-`<dependency>`
-    `<groupId>org.webjars</groupId>`
-    `<artifactId>bootstrap</artifactId>`
-    `<version>3.3.6</version>`
-`</dependency>`
+<dependency>
+    <groupId>org.webjars</groupId>
+    <artifactId>bootstrap</artifactId>
+    <version>3.3.6</version>
+</dependency>
 
-`<dependency>`
-    `<groupId>org.webjars</groupId>`
-    `<artifactId>bootstrap-datepicker</artifactId>`
-    `<version>1.0.1</version>`
-`</dependency>`
+<dependency>
+    <groupId>org.webjars</groupId>
+    <artifactId>bootstrap-datepicker</artifactId>
+    <version>1.0.1</version>
+</dependency>
 
-`<dependency>`
-    `<groupId>org.webjars</groupId>`
-    `<artifactId>jquery</artifactId>`
-    `<version>1.9.1</version>`
-`</dependency>`
+<dependency>
+    <groupId>org.webjars</groupId>
+    <artifactId>jquery</artifactId>
+    <version>1.9.1</version>`
+</dependency>
 
 ## Insertamos los enlaces en las paginas correspondientes
 
