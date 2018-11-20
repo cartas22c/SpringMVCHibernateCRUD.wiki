@@ -1,5 +1,6 @@
 
 ## Añadimos al pom las dependencias para bootstrap y jquery
+
 <dependency>
     <groupId>org.webjars</groupId>
     <artifactId>bootstrap</artifactId>
@@ -18,8 +19,6 @@
     <version>1.9.1</version>
 </dependency>
 
-
-***
 
 ### Referring to bootstrap css
 
