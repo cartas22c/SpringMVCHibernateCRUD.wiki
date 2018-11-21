@@ -7,7 +7,11 @@ Por un lado, tenemos las anotaciones con las que haremos que nuestras clases sea
 
 Todos los atributos de la clase anotada con @Entity se guardarán a su vez en base de datos, por lo que no es necesario anotarlos uno a uno, salvo que queramos algo especial de ellos, como en el caso del campo que hace de identificador. La siguiente clase es un ejemplo de clase anotada para ser persistente
 
-``package com.chuidiang.ejemplos.domain;
+
+***
+
+
+package com.chuidiang.ejemplos.domain;
 
 import javax.persistence.Entity;
 import javax.persistence.GeneratedValue;
